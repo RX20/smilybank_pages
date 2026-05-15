@@ -1,0 +1,21 @@
+title: Smiley Bank
+description: A reward system for parents who'd rather notice the smiles.
+theme: jekyll-theme-cayman
+
+# Hide page list at the top of every page
+show_downloads: false
+
+# Plugins enabled by GitHub Pages
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+
+# Treat .md links as page links (no .md in URL)
+relative_links:
+  enabled: true
+  collections: false
+
+# Ignore root-level files we don't want as pages
+exclude:
+  - README.md
+  - .git
