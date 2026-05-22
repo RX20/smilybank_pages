@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Last updated: 2026-05-10**
+**Last updated: 2026-05-22**
 
 This is the privacy policy for Smiley Bank ("the app"). We've written it in plain English instead of legalese because we want you to actually read it.
 
@@ -16,7 +16,7 @@ This is the privacy policy for Smiley Bank ("the app"). We've written it in plai
 - Your family's data (kids, smiles, transactions, rewards, pet) lives in your private Firebase account.
 - We don't sell your data, run ads against it, or share it with third parties.
 - Kids never sign in to anything outside the app.
-- You can delete everything at any time.
+- You can delete everything at any time — right from Settings, no email required.
 
 ## What we collect, why, and where it lives
 
@@ -65,7 +65,7 @@ The one technical exception is Google Firebase, which is the storage backend for
 - **See your data** — sign in to the app and you can read everything we have.
 - **Edit your data** — change kid names, avatars, transactions, rewards, behaviors, etc. in-app at any time.
 - **Delete a kid** — Family tab → tap kid → Remove this kid. Hard-deletes the kid profile, all transactions, and the pet from Firestore.
-- **Delete your entire family / account** — email us (see Contact below) and we'll wipe your family document and your auth account within 7 business days.
+- **Delete your entire family / account** — Settings → Delete Account. This deletes your Firebase Auth account and all family data immediately. You can also email us (see Contact below) as a fallback.
 
 If you live in a jurisdiction with formal data-protection laws (GDPR, CCPA, PIPEDA, etc.), you have the legal rights those laws describe in addition to what's listed above. We honor those requests in good faith.
 

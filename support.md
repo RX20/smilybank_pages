@@ -87,7 +87,7 @@ Family tab top-right → **Switch to Kids Mode** (the swap icon next to the gear
 Settings → **Sign Out Completely** clears your kids from this device too. Use this if you're handing the phone off permanently.
 
 **How do I delete my account and family entirely?**
-Email us at the address above with "Delete my account" in the subject and we'll wipe your family document, all kid data, all transactions, and your auth record within 7 business days.
+Settings → **Delete Account**. This permanently deletes your Firebase Auth account, your family document, and all associated data (kids, transactions, rewards, pet) immediately — no waiting, no email required. You can also email us at ricoxxo@gmail.com as a fallback.
 
 ### Privacy
 
